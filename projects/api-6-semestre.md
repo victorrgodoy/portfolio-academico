@@ -53,9 +53,9 @@ Além disso, fui responsável por toda a etapa de Modelagem de Dados do projeto:
 | **Docker**      | Autonomia     | Subida e integração do ecossistema de microsserviços localmente e em CI. | 
 
 ## Soft Skills
-- **Comunicação Ativa e Alinhamento Técnico:** *Mantive transparência constante sobre o andamento das tarefas e decisões técnicas com toda a equipe. Produzi documentações técnicas detalhadas (como a da Query Tool) e estruturei contratos claros de integração (DTOs, contratos gRPC e profile dev no Spring), garantindo que os colegas pudessem consumir os serviços e desenvolver em paralelo sem bloqueios ou retrabalho.*
-- **Foco em Qualidade e Resiliência:** *Implementei uma cultura sólida de testes automatizados cobrindo todas as frentes da aplicação (Vitest no Front, JUnit no Back e Pytest na IA). Isso garantiu que o código integrado fosse robusto, documentado e resistente a regressões desde as primeiras Sprints.*
-- **Visão Sistêmica (DX e UX):** *Além de pensar na usabilidade do usuário final (com validações de formulário em tempo real e mensagens amigáveis de erro), tive preocupação ativa com a experiência dos desenvolvedores do time, implementando mecanismos que facilitavam os testes locais e a integração contínua.*
-- **Autonomia e Autogestão:** *Atuei de ponta a ponta na arquitetura da solução, assumindo demandas críticas de Modelagem de Dados, Engenharia de Prompt/IA, Segurança de APIs e desenvolvimento Front-End, cumprindo os critérios de aceite estabelecidos sem necessidade de microgerenciamento.*
+- **Trabalho em Equipe:** Colaboração ativa durante as sprints, ajudando e apoiando os colegas.
+- **Comunicação Assertiva:** Transparência constante sobre o andamento das tarefas e decisões técnicas, garantindo o alinhamento de toda a equipe.
+- **Autonomia:** Capacidade de assumir demandas complexas e organizar o próprio fluxo de trabalho para cumprir os prazos sem necessidade de microgerenciamento.
+- **Resolução de Problemas:** Postura analítica e proativa para identificar obstáculos técnicos e propor soluções eficientes para manter o andamento do projeto.
 
 [Voltar](../README.md)

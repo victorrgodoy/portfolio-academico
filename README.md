@@ -26,7 +26,9 @@ Hoje, foco minha evolução no ecossistema Full Stack. Mais do que escrever cód
 </table>
 
 ### Histórico Profissional
-Atualmente sou Desenvolvedor Full Stack em uma startup focada em soluções tecnológicas para o ecossistema de beleza, cuja missão é atuar no ciclo completo de desenvolvimento de novas funcionalidades e evolução do produto. Minhas atribuições concentram-se no desenvolvimento de sistemas complexos, lidando com desafios reais de arquitetura de software, otimização, modelagem de bancos de dados e segurança da informação, sempre focando em transformar regras de negócio em código eficiente e escalável. No dia a dia, utilizo Laravel para a construção de APIs REST sólidas e Angular para criar interfaces dinâmicas, priorizando a melhor experiência de usabilidade para o usuário final.
+Recentemente, encerrei um ciclo de 11 meses (até setembro de 2026) atuando como Desenvolvedor Full Stack em uma startup focada em soluções tecnológicas para o ecossistema de beleza. Lá, participei do ciclo completo de desenvolvimento e evolução do produto. Minhas atribuições concentraram-se na construção de sistemas complexos, lidando com desafios de arquitetura de software, otimização, modelagem de bancos de dados e segurança da informação, utilizando Laravel para a estruturação de APIs REST sólidas e Angular para a criação de interfaces dinâmicas.
+
+Atualmente, atuo como Administrador de TI na Bossa Nova Invest, uma empresa familiar. Nessa função, sou responsável pelo gerenciamento de acessos, administração de domínios e configuração de soluções corporativas.
 
 ---
 
