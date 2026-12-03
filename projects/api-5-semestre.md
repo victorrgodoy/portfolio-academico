@@ -12,7 +12,7 @@ A empresa enfrenta gargalos operacionais no relacionamento com o cliente devido 
 O Orbita: uma plataforma integrada que centraliza e automatiza o fluxo de atendimento. A jornada começa com uma triagem inteligente via aplicativo mobile, que resolve demandas simples e direciona os casos complexos de forma assertiva para equipes humanas estruturadas por níveis de suporte.
 A solução oferece flexibilidade total: os clientes interagem por um aplicativo mobile moderno, os atendentes operam via web, e os administradores gerenciam filas e monitoram o desempenho em tempo real por meio de um painel web robusto. Tudo isso com registro automatizado do histórico de ponta a ponta, garantindo controle gerencial e eficiência operacional.
 
-##### [Repositório](https://github.com/CodeDontBlow/pro4tech-Orbita)
+##### [Repositório](https://github.com/victorrgodoy/orbita-projeto-5-fatec)
 
 #### Tecnologias Utilizadas
 | **Tecnologia**  | **Funcionalidade**                                                                                                   |
