@@ -11,7 +11,7 @@ Projeto acadêmico desenvolvido em parceria com uma empresa que identificou difi
 ## Solução
 A solução foi uma aplicação web de capacitação que combina conteúdo educativo com avaliação prática entre membros da equipe, habilitando os usuários a aplicar os princípios do Scrum no cotidiano profissional.
 
-##### [Repositório](https://github.com/martimds/fatec-api-1)
+##### [Repositório](https://github.com/victorrgodoy/agile-learn-projeto-1-fatec)
 
 ## Tecnologias utilizadas
 
