@@ -12,7 +12,7 @@ Empresas possuem regras de negócio para comissionamento que mudam constantement
 O Camplana: uma plataforma que utiliza IA Generativa explicável (a agente **Lana**) para planejar e simular campanhas de comissionamento. Pela plataforma, o gerente descreve a regra desejada em linguagem natural por meio de um chat. A IA interpreta o comando, extrai os parâmetros e permite que o usuário simule o impacto financeiro daquela campanha sobre o histórico real de vendas da empresa.
 Para garantir precisão e evitar alucinações da IA, **nenhum cálculo financeiro vem diretamente da LLM**: a IA atua apenas gerando o código Python da regra. Esse código é executado em um ambiente isolado sobre o banco de dados e conferido contra um cálculo determinístico, retornando ao usuário um resultado explicável, rastreável e seguro.
 
-##### [Repositório](https://github.com/CodeDontBlow/domrock-Camplana)
+##### [Repositório](https://github.com/victorrgodoy/camplana-projeto-6-fatec)
 
 #### Tecnologias Utilizadas
 | **Tecnologia**  | **Funcionalidade**                                                                                                   |
