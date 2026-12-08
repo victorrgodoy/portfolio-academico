@@ -43,15 +43,13 @@ Busca Vetorial (Embeddings): Responsável pela vetorização dos dados de NCM ut
 | Tecnologia      | Proficiência       | Descrição                                                                     |
 | :-------------- | :----------------- | :---------------------------------------------------------------------------- |
 | **Python**  | Autonomia     | Desenvolvimento completo da aplicação e integração de APIs.               |
-| **PostgreSQL** | Autonomia     | Modelagem do esquema relacional e implementação de consultas eficientes via TypeORM.                                 |
+| **PostgreSQL** | Autonomia     | Modelagem do esquema relacional e implementação de consultas eficientes via SQLAlchemy.                                 |
 | **ChromaDB** | Autonomia | Gerenciamento de bancos vetoriais e otimização de busca por similaridade. | 
 | **Git**         | Autonomia | Controle de versão, trabalho em equipe com branches e gestão de repositórios. |
 
 ## Soft Skills
-- **Proatividade:** *Tomei a iniciativa de pesquisar e implementar tecnologias de LLM Embeddings e bancos de dados vetoriais logo no início do projeto, antecipando desafios técnicos e buscando constantemente a melhoria na precisão dos resultados de busca.*
+**Proatividade:** *Pesquisei por conta própria sobre embeddings e bancos vetoriais logo no início do projeto e encontrei o ChromaDB. Ao longo do desenvolvimento da API, os ajustes nos embeddings foram tornando a busca cada vez mais precisa.*
 
-- **Comunicação:** *Prezei pela transparência e compartilhamento de conhecimento. Todas as descobertas sobre novas tecnologias foram detalhadas para a equipe, alinhando o nível técnico de todos e evitando retrabalho.*
-
-- **Autonomia**: *Demonstrei independência na configuração do ambiente de desenvolvimento e na resolução de bugs complexos. Gerenciei meus próprios prazos, servindo como um ponto de apoio técnico confiável para o grupo sem a necessidade de supervisão constante.*
+**Comunicação:** *Expliquei à equipe como funcionam os embeddings, qual o papel do ChromaDB e como é estruturada a NCM, que tem códigos "pai" e subcódigos. Isso foi importante porque o embedding precisava percorrer esses dois níveis para ficar mais preciso.*
 
 [Voltar](../README.md) 

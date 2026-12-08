@@ -48,14 +48,11 @@ Além disso, fui responsável por toda a etapa de Modelagem de Dados do projeto:
 | **Python / FastAPI** | Autonomia     | Criação de microsserviços de IA, integração de LLMs e ferramentas (*tools*). |
 | **Vue.js / Vitest** | Autonomia     | Criação de interfaces reativas, componentização, validação de formulários e testes de UI. |
 | **PostgreSQL**  | Autonomia     | Modelagem do banco (conceitual/lógico), normalização de dados e *queries* seguras. |
-| **LangGraph / LLM** | Autonomia | Desenvolvimento de agentes de IA, RAG, implementação de Guardrails e prompts. |
 | **Pytest**      | Autonomia     | Desenvolvimento de testes unitários isolados com fakes e validação do fluxo do agente. |
-| **Docker**      | Autonomia     | Subida e integração do ecossistema de microsserviços localmente e em CI. | 
 
 ## Soft Skills
-- **Trabalho em Equipe:** Colaboração ativa durante as sprints, ajudando e apoiando os colegas.
-- **Comunicação Assertiva:** Transparência constante sobre o andamento das tarefas e decisões técnicas, garantindo o alinhamento de toda a equipe.
-- **Autonomia:** Capacidade de assumir demandas complexas e organizar o próprio fluxo de trabalho para cumprir os prazos sem necessidade de microgerenciamento.
-- **Resolução de Problemas:** Postura analítica e proativa para identificar obstáculos técnicos e propor soluções eficientes para manter o andamento do projeto.
+**Comunicação:** *Nesta etapa a equipe já estava mais madura, então a comunicação deixou de focar em explicar conteúdo técnico, como nos projetos anteriores, e passou a focar em transparência de status. Mantinha o grupo atualizado pelo WhatsApp sobre o que estava fazendo e o que havia finalizado, avisava quando abria um PR e mantinha sempre atualizado o status das minhas tarefas.*
+
+**Autonomia:** *Assumi as demandas complexas do back-end e da IA: a camada de segurança, a modelagem de dados e a ferramenta Text-to-SQL. Conduzi cada uma de forma independente, entregando as tarefas com ajustes mínimos e sem precisar de apoio da equipe para concluí-las.*
 
 [Voltar](../README.md)

@@ -50,17 +50,15 @@ Além da parte estrutural, implementei o Redis para otimizar a experiência do u
 | **Postgresql**       | Autonomia     | Modelagem do esquema relacional e implementação de consultas eficientes via TypeORM.                                 |
 | **Python** | Com Auxilio | Scripting para o tratamento, limpeza e normalização de grandes volumes de dados brutos. |
 | **Express.js** | Autonomia | Criação da arquitetura de API REST, gerenciamento de rotas e integração de middlewares. |
-| **Redis** | Com Auxilia | Implementação de camadas de cache para otimizar a performance e reduzir a latência da aplicação. | 
+| **Redis** | Autonomia | Implementação de camadas de cache para otimizar a performance e reduzir a latência da aplicação. | 
 | **Git**         | Autonomia | Controle de versão, trabalho em equipe com branches e gestão de repositórios. |
 
 
 ## Soft Skills
-- **Proatividade:** *Foquei na antecipação de soluções para o projeto. Identifiquei gargalos de performance e propus prontamente a implementação do Redis para otimizar as consultas. Além disso, sugeri e apliquei o modelo Star Schema na arquitetura do banco, visando uma estrutura mais eficiente para a análise de grandes volumes de dados.*
+**Proatividade:** *Identifiquei gargalos de performance e propus e implementei o Redis para otimizar as consultas. Também sugeri e apliquei o modelo Star Schema na arquitetura do banco, buscando uma estrutura mais eficiente para a análise de grandes volumes de dados.*
 
-- **Comunicação:** *Prezei pela transparência e pelo aprendizado em grupo. Toda nova tecnologia ou melhoria de código era compartilhada detalhadamente com a equipe, garantindo que todos estivessem tecnicamente alinhados. Isso evitou retrabalho e permitiu que o projeto seguisse um fluxo ágil.*
+**Comunicação:** *Compartilhava o andamento e as decisões técnicas com a equipe pelo WhatsApp e em reuniões. Expliquei ao grupo como estava sendo feita a limpeza dos dados, como eu persistia os dados no PostgreSQL e como separei as responsabilidades do back-end em camadas, para que todos estivessem alinhados com a arquitetura.*
 
-- **Colaboração** *Trabalhei em total sintonia com o time, garantindo que minhas tarefas estivessem sempre integradas ao progresso coletivo. Além de facilitar o fluxo de trabalho dos demais desenvolvedores, mantive o compromisso com a qualidade das entregas para que o projeto avançasse sem interrupções.*
-
-- **Autonomia**: *Demonstrei independência na configuração completa do ambiente de desenvolvimento e na resolução de desafios técnicos complexos. Gerenciei meu próprio fluxo de trabalho com segurança, o que me permitiu cumprir os prazos estabelecidos sem a necessidade de supervisão constante, agindo como um suporte técnico confiável para o grupo.*
+**Colaboração:** *Um colega não havia conseguido concluir a implementação do WebSocket. Mesmo não sendo uma tarefa minha, assumi e ajudei a implementá-la para que o projeto não ficasse travado.*
 
 [Voltar](../README.md)

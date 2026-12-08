@@ -69,8 +69,8 @@ Implementei a camada de persistência e a lógica de execução das queries reto
 
 
 ## Soft Skills
-- **Proatividade:** *Tomei a iniciativa na fase de pesquisa técnica, identificando os modelos de LLM mais eficientes no Ollama e estruturando o MVP (Mínimo Produto Viável) do projeto. Minha experiência prévia em Java permitiu acelerar a entrega da base do sistema.*
+**Proatividade:** *Tomei a iniciativa na fase de pesquisa técnica, identificando os modelos de LLM mais eficientes no Ollama e estruturando o MVP (Mínimo Produto Viável) do projeto. Minha experiência prévia em Java permitiu acelerar a entrega da base do sistema.*
 
-- **Comunicação:** *Promovi o alinhamento técnico entre os membros da equipe que exploravam diferentes abordagens. Liderei a integração dos módulos desenvolvidos separadamente, garantindo que a melhor solução técnica (em termos de arquitetura e modelo de IA) fosse adotada como padrão do projeto.*
+**Liderança:** *Cada integrante explorou uma abordagem diferente: modelos de LLM distintos dentro do Ollama e formas diferentes de tratar o JSON retornado pelos modelos, com bibliotecas específicas ou com o próprio LangChain4j. Reunidos em sala, cada um apresentou seu projeto e justificou suas escolhas, e a decisão foi tomada por comparação e discussão em grupo. Na integração final, a arquitetura de back-end que desenvolvi serviu de base, e incorporei apenas os trechos dos colegas que eram melhores que os meus, para que o sistema ficasse completo.*
 
 [Voltar](../README.md)

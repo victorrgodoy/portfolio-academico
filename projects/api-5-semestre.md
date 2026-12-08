@@ -25,7 +25,7 @@ A solução oferece flexibilidade total: os clientes interagem por um aplicativo
 | **Next.js** |         Framework React utilizado para o desenvolvimento do frontend web, permitindo renderização no lado do servidor (SSR), gerenciamento eficiente de rotas e otimização de performance.
 | **React.js**         | Biblioteca utilizada para construir a interface web do usuário, com foco em componentes interativos, painéis e dashboards. |
 | **Tailwind CSS**         | Framework CSS utilizado para a estilização e construção dos elementos visuais da interface web. |
-| **MiniIO** |          Servidor de armazenamento de objetos de alta performance, utilizado para gerenciar e armazenar mídias, imagens e anexos trafegados no chat. |
+| **MinIO** |          Servidor de armazenamento de objetos de alta performance, utilizado para gerenciar e armazenar mídias, imagens e anexos trafegados no chat. |
 | **Git**         | Sistema de controle de versão utilizado para gerenciar e versionar o código-fonte.                                   |
 | **Figma** | Software de design usado para criar o protótipo visual e o layout das telas. |
 
@@ -59,8 +59,6 @@ Arquitetura de Componentes: Estruturei o projeto seguindo as melhores práticas 
 | **Git**         | Autonomia | Controle de versão, trabalho em equipe com branches e gestão de repositórios. |
 
 ## Soft Skills
-- **Proatividade:** *Demonstrei forte iniciativa desde o primeiro dia do projeto. Fui o responsável por antecipar as necessidades técnicas da equipe ao configurar toda a infraestrutura inicial com Docker e estruturar a arquitetura base do Back-End. Essa ação garantiu que o time tivesse um ambiente pronto, padronizado e escalável para começar a desenvolver sem gargalos.*
-
-- **Autonomia**: *Sempre pautei meu trabalho na independência e na confiabilidade. Demonstrei alta capacidade de autogerenciamento ao resolver bugs complexos por conta própria e ao implementar regras de negócio refinadas. Além disso, fiz a gestão dos meus próprios prazos de entrega, garantindo a qualidade do código sem a necessidade de microgerenciamento.*
+**Proatividade:** *Demonstrei forte iniciativa desde o primeiro dia do projeto. Fui o responsável por antecipar as necessidades técnicas da equipe ao configurar toda a infraestrutura inicial com Docker e estruturar a arquitetura base do Back-End. Essa ação garantiu que o time tivesse um ambiente pronto, padronizado e escalável para começar a desenvolver sem gargalos.*
 
 [Voltar](../README.md) 
