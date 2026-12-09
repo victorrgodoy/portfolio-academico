@@ -63,34 +63,34 @@ Atualmente, atuo como Administrador de TI na Bossa Nova Invest, uma empresa fami
 
 **2023-2 — Plataforma Web sobre Scrum**  
 Empresa parceira: FATEC São José dos Campos - SP  
-[Repositório](projects/api-1-semestre.md)
+[Repositório](https://github.com/victorrgodoy/portfolio-academico/blob/main/projects/api-1-semestre.md)
 
 ---
 
 **2024-1 — Aplicação Desktop com Consulta em Linguagem Natural**  
 Empresa parceira: FATEC São José dos Campos - SP  
-[Repositório](projects/api-2-semestre.md)
+[Repositório](https://github.com/victorrgodoy/portfolio-academico/blob/main/projects/api-2-semestre.md)
 
 ---
 
 **2025-1 — Plataforma Web com Dashboard de Comércio Exterior Brasileiro**  
 Empresa parceira: FATEC São José dos Campos - SP  
-[Repositório](projects/api-3-semestre.md)
+[Repositório](https://github.com/victorrgodoy/portfolio-academico/blob/main/projects/api-3-semestre.md)
 
 ---
 
 **2025-2 — Plataforma Web com Agente de IA para Registro Aduaneiro**  
 Empresa parceira: TecSys  
-[Repositório](projects/api-4-semestre.md)
+[Repositório](https://github.com/victorrgodoy/portfolio-academico/blob/main/projects/api-4-semestre.md)
 
 ---
 
 **2026-1 — Aplicação Mobile e Web para Centralização e Triagem de Atendimento**  
 Empresa parceira: Pro4Tech  
-[Repositório](projects/api-5-semestre.md)
+[Repositório](https://github.com/victorrgodoy/portfolio-academico/blob/main/projects/api-5-semestre.md)
 
 ---
 
 **2026-2 — Plataforma Web com IA Generativa para Criar Novas Campanhas de Comissionamento**  
 Empresa parceira: Dom Rock  
-[Repositório](projects/api-6-semestre.md)
+[Repositório](https://github.com/victorrgodoy/portfolio-academico/blob/main/projects/api-6-semestre.md)
