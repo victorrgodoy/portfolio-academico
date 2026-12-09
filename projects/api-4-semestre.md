@@ -9,7 +9,7 @@ Creonice Honório
 Os funcionários da empresa relatavam que demoravam muito tempo para encontrar todos os dados relacionados a um determinado produto importado. Após reunir essas informações, era necessário criar manualmente uma planilha que posteriormente seria utilizada para apresentar os detalhes da importação à Receita Federal. Como a empresa importa muitos produtos eletrônicos, esse processo era demorado e exigia bastante trabalho operacional.
 
 #### Solução
-Foi desenvolvida uma página web para automatizar esse fluxo. O sistema recebia um PDF gerado pela empresa contendo o código do produto. A partir desse código, eram realizadas buscas em sites especializados para localizar informações correspondente ao produto.
+Foi desenvolvida uma página web para automatizar esse fluxo. O sistema recebia um PDF gerado pela empresa contendo o código do produto. A partir desse código, eram realizadas buscas em sites especializados para localizar informações correspondentes ao produto.
 Após encontrar as informações do produto, os dados eram enviados para uma IA de embeddings, responsável por comparar os resultados encontrados com a tabela oficial do governo, identificando assim o NCM mais adequado.
 Por fim, o sistema gerava automaticamente uma planilha Excel contendo todas as informações necessárias, como nome do produto, código NCM, região e demais dados exigidos pela Receita Federal. Com isso, o processo passou a ser realizado em muito menos tempo e com menor esforço manual.
 

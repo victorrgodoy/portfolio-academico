@@ -48,7 +48,7 @@ Além da parte estrutural, implementei o Redis para otimizar a experiência do u
 | :-------------- | :----------------- | :---------------------------------------------------------------------------- |
 | **Typescript**  | Autonomia     | Desenvolvimento completo da aplicação e integração de APIs.               |
 | **Postgresql**       | Autonomia     | Modelagem do esquema relacional e implementação de consultas eficientes via TypeORM.                                 |
-| **Python** | Com Auxilio | Scripting para o tratamento, limpeza e normalização de grandes volumes de dados brutos. |
+| **Python** | Com auxílio | Scripting para o tratamento, limpeza e normalização de grandes volumes de dados brutos. |
 | **Express.js** | Autonomia | Criação da arquitetura de API REST, gerenciamento de rotas e integração de middlewares. |
 | **Redis** | Autonomia | Implementação de camadas de cache para otimizar a performance e reduzir a latência da aplicação. | 
 | **Git**         | Autonomia | Controle de versão, trabalho em equipe com branches e gestão de repositórios. |
