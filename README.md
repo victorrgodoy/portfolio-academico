@@ -34,9 +34,9 @@ Atualmente, atuo como Administrador de TI na Bossa Nova Invest, uma empresa fami
 
 ### Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Godoy-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/seu-perfil)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Godoy-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/victorgodoy-/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-VictorGodoy-181717?style=flat&logo=github)](https://github.com/seu-usuario)
+[![GitHub](https://img.shields.io/badge/GitHub-VictorGodoy-181717?style=flat&logo=github)](https://github.com/victorrgodoy)
 
 [![E-mail](https://img.shields.io/badge/E--mail-vgodoy.dev%40icloud.com-3693F3?style=flat&logo=icloud&logoColor=white)](mailto:vgodoy.dev@icloud.com)
 
