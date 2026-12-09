@@ -61,4 +61,4 @@ Arquitetura de Componentes: Estruturei o projeto seguindo as melhores práticas 
 ## Soft Skills
 **Proatividade:** *Demonstrei forte iniciativa desde o primeiro dia do projeto. Fui o responsável por antecipar as necessidades técnicas da equipe ao configurar toda a infraestrutura inicial com Docker e estruturar a arquitetura base do Back-End. Essa ação garantiu que o time tivesse um ambiente pronto, padronizado e escalável para começar a desenvolver sem gargalos.*
 
-[Voltar](../README.md) 
+[Voltar](https://github.com/victorrgodoy/portfolio-academico)

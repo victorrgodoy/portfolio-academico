@@ -55,4 +55,4 @@ Além disso, fui responsável por toda a etapa de Modelagem de Dados do projeto:
 
 **Autonomia:** *Assumi as demandas complexas do back-end e da IA: a camada de segurança, a modelagem de dados e a ferramenta Text-to-SQL. Conduzi cada uma de forma independente, entregando as tarefas com ajustes mínimos e sem precisar de apoio da equipe para concluí-las.*
 
-[Voltar](../README.md)
+[Voltar](https://github.com/victorrgodoy/portfolio-academico)

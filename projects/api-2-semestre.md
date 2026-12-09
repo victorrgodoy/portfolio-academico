@@ -73,4 +73,4 @@ Implementei a camada de persistência e a lógica de execução das queries reto
 
 **Liderança:** *Cada integrante explorou uma abordagem diferente: modelos de LLM distintos dentro do Ollama e formas diferentes de tratar o JSON retornado pelos modelos, com bibliotecas específicas ou com o próprio LangChain4j. Reunidos em sala, cada um apresentou seu projeto e justificou suas escolhas, e a decisão foi tomada por comparação e discussão em grupo. Na integração final, a arquitetura de back-end que desenvolvi serviu de base, e incorporei apenas os trechos dos colegas que eram melhores que os meus, para que o sistema ficasse completo.*
 
-[Voltar](../README.md)
+[Voltar](https://github.com/victorrgodoy/portfolio-academico)

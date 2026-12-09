@@ -61,4 +61,4 @@ Além da parte estrutural, implementei o Redis para otimizar a experiência do u
 
 **Colaboração:** *Um colega não havia conseguido concluir a implementação do WebSocket. Mesmo não sendo uma tarefa minha, assumi e ajudei a implementá-la para que o projeto não ficasse travado.*
 
-[Voltar](../README.md)
+[Voltar](https://github.com/victorrgodoy/portfolio-academico)

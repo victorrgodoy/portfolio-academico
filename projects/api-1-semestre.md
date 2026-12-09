@@ -57,4 +57,4 @@ Participei ativamente da etapa de design no **Figma**, contribuindo com ideias e
 
 **Comunicação**: *Como Product Owner, eu era o elo entre o cliente e a equipe. Levantava as informações diretamente com o cliente e as repassava ao time de forma objetiva pelo Trello e pelo WhatsApp, mantendo todos atualizados sobre o que já havia sido concluído e o que ainda estava pendente.*
 
-[Voltar](../README.md)
+[Voltar](https://github.com/victorrgodoy/portfolio-academico)

@@ -52,4 +52,4 @@ Busca Vetorial (Embeddings): Responsável pela vetorização dos dados de NCM ut
 
 **Comunicação:** *Expliquei à equipe como funcionam os embeddings, qual o papel do ChromaDB e como é estruturada a NCM, que tem códigos "pai" e subcódigos. Isso foi importante porque o embedding precisava percorrer esses dois níveis para ficar mais preciso.*
 
-[Voltar](../README.md) 
+[Voltar](https://github.com/victorrgodoy/portfolio-academico)
